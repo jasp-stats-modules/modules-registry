@@ -145,3 +145,6 @@
 [submodule "Community/jaspGCEstim"]
 	path = Community/jaspGCEstim
 	url = https://github.com/jasp-stats-modules/jaspGCEstim.git
+[submodule "Community/jaspNorming"]
+	path = Community/jaspNorming
+	url = https://github.com/jasp-stats-modules/jaspNorming.git

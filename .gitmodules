@@ -148,3 +148,6 @@
 [submodule "Community/jaspNorming"]
 	path = Community/jaspNorming
 	url = https://github.com/jasp-stats-modules/jaspNorming.git
+[submodule "Community/jaspSafeStats"]
+	path = Community/jaspSafeStats
+	url = https://github.com/jasp-stats-modules/jaspSafeStats.git
